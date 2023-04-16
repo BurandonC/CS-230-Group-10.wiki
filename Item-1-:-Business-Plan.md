@@ -11,3 +11,25 @@ We are a startup company that is focused on improving the mental health of peopl
 ### Questions that guide the company
 1. How can we further improve the lives of people outside of the app?
 2. What can we do for a user after their life have been improved after using our app?
+
+## External Opportunities
+We want to showcase our service to special conferences and meetings that have notable impact towards issues we're hoping to resolve. We plan to attend Mental Health America Annual Conference [https://www.mhanational.org/conference](https://www.mhanational.org/conference) and the Health 2.0 Conference [https://www.health2con.com/events/conferences/](https://www.health2con.com/events/conferences/). These meetings are part of the mental health and digital health space.
+
+## Strategy
+### Objective: Increase User Engagement
+Key Results:
+* Increase monthly active users (MAUs) by 20% within the next quarter.
+* Achieve a 30% increase in user retention rate over the next six months.
+* Increase average session duration by 15% within the next quarter.
+
+### Objective: Expand Market Reach
+Key Results:
+* Launch in two new geographic markets within the next fiscal year.
+* Increase website traffic from organic search by 50% within the next six months.
+* Establish partnerships with three key influencers in the mental health space within the next quarter.
+
+### Objective: Enhance Product Innovation
+Key Results:
+* Launch two new features or updates to the product within the next quarter based on customer feedback.
+* Conduct usability testing with at least 20 users to gather feedback for product improvement within the next month.
+* Achieve a customer satisfaction score (CSAT) of 90% or above in the next customer survey.
