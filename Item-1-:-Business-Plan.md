@@ -25,7 +25,7 @@ Key Results:
 ### Objective: Expand Market Reach
 Key Results:
 * Launch in two new geographic markets within the next fiscal year.
-* Increase website traffic from organic search by 50% within the next six months.
+* Increase website and application traffic from organic search by 50% within the next six months.
 * Establish partnerships with three key influencers in the mental health space within the next quarter.
 
 ### Objective: Enhance Product Innovation
@@ -33,3 +33,8 @@ Key Results:
 * Launch two new features or updates to the product within the next quarter based on customer feedback.
 * Conduct usability testing with at least 20 users to gather feedback for product improvement within the next month.
 * Achieve a customer satisfaction score (CSAT) of 90% or above in the next customer survey.
+
+To differentiate us from the other companies in the field, we plan to have specialized solutions and tailor the service to anyone using our app. We want to take as much feedback as possible to meet the needs of many. 
+
+## Slogan
+### "Empowering Minds, Inspiring Lives: Your Mental Health, Our Priority."
