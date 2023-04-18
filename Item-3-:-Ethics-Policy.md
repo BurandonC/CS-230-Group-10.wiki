@@ -1,4 +1,4 @@
-Item 3: Ethics Policy 
+
 # Core Items
 We have robust ethics policies in place to ensure the well-being and safety of our clients, staff, and the community. 
 ### 1. Confidentiality and Privacy: 
