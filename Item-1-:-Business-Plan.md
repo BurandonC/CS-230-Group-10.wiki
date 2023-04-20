@@ -13,8 +13,7 @@ We are a startup company that is focused on improving the mental health of peopl
 2. What can we do for a user after their life have been improved after using our app?
 
 ## The Team
-![](https://i.imgur.com/e0fKG8F.png)
-![](https://i.imgur.com/e0fKG8F.png)
+![](https://i.imgur.com/e0fKG8F.png) ![](https://i.imgur.com/e0fKG8F.png)
 
 ## External Opportunities
 We want to showcase our service to special conferences and meetings that have notable impact towards issues we're hoping to resolve. We plan to attend Mental Health America Annual Conference [https://www.mhanational.org/conference](https://www.mhanational.org/conference) and the Health 2.0 Conference [https://www.health2con.com/events/conferences/](https://www.health2con.com/events/conferences/). These meetings are part of the mental health and digital health space.
