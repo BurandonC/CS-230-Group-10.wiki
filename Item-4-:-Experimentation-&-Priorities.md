@@ -1,9 +1,12 @@
+# The Prototype
+A simple prototype can be created as a website. Using services such as Squarespace or Weebly gives us access to many templates on which a simple version of the application can be built. Only the core functions will be implemented to save time.
+
 # **Objective 1 Increase User Engagement**
 ## Experiment: 
 Test different personalized recommendations to increase user engagement.
 
 ## Tools:
-* Google Analytics: To track website traffic, user behavior, and metrics.
+* Google Analytics: Track website traffic, user behavior, and metrics.
 * CRM software: To collect user data such as demographics, interests, and behavior.
 * A/B testing software: To create and run different personalized recommendations.
 * Survey tools: To gather user feedback on their experience with the recommendations.
@@ -29,7 +32,7 @@ Test influencer marketing to expand market reach.
 ## Tools:
 * Social media management tools: To research and identify key influencers in the mental health space.
 * Email marketing software: To reach out to influencers and track responses.
-* Website analytics tools: To monitor website and application traffic from organic search.
+* Website analytics tools: Monitor website and application traffic from organic search.
 * Survey tools: To gather user feedback on the influencer marketing campaign.
 
 ## Steps:
@@ -62,7 +65,7 @@ Enhancing Product Innovation with User Testing
 3. Test the new features with at least 20 users and collect feedback.
 4. Refine the new features based on user testing feedback
 6. Launch the refined new features
-7. Use survey tools to measure customer satisfaction and aim for a score of 90% or above.
+7. Use survey tools to measure customer satisfaction and aim for a 90% or above score.
 8. Analyze results: Analyze the data from user testing and customer satisfaction surveys to determine the effectiveness of the new features.
 
 ## Involving potential customers:
@@ -70,3 +73,5 @@ Enhancing Product Innovation with User Testing
 * Provide incentives, such as free access or discounts 
 * improve the new features based on customer needs to increase engagement.
 
+# Priorities
+The highest priority should be placed on Objective 3. Since the Mindful Me app is only in the beginning stages, most emphasis should be placed on developing physical access. Having user input from the beginning of development will ensure the app functions with maximum satisfaction. This would also help with testing the other experiments, like giving influencers a better idea of what the app will be. 
