@@ -13,6 +13,9 @@
 * As a company we love to have people around us and the globe to be healthy. We love to see that people around us are succeeding in their lives and if they need help with anything they have the appropriate resources to help them out. 
 * We know that life could be cruel and unfair and as a result many people are struggling in the world and we afraid on what people do to themselves because they think they are alone. That is why we decided to make this application we wanted a way for people to connect to resources that are able to help them in their trying times.
 
-## **C. Summary**
-* Our company's culture:
-1. z
+## **C. Our Cultural Summary**
+1. Communication
+2. Social Responsibility
+3. Teamwork
+4. Open Minded
+
