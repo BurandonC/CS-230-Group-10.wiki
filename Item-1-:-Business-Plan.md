@@ -13,8 +13,9 @@ We are a startup company that is focused on improving the mental health of peopl
 2. What can we do for a user after their life have been improved after using our app?
 
 ## The Team
+## Brandon Chau
+Brandon is a student studying Computer Science in CSU East Bay. He has a strong background in programming languages such as Java, Python, and C++, as well as experience with database management, software development, and computer networking. Throughout his years he has been creating mobile applications and learning to build software. In addition, he has developed good problem solving skills and critical thinking while working with us. He has helped the company solve issues that fits the customer's needs. 
 ![](https://i.imgur.com/e0fKG8F.png)
-Brandon is a student studying Computer Science in CSU East Bay. He has a strong background in programming languages such as Java, Python, and C++, as well as experience with database management, software development, and computer networking. Throughout his years he has been creating mobile applications and learning to build software. In addition, he has developed good problem solving skills and critical thinking while working with us. He has helped the company solve issues that fits the customer's needs. ![](https://i.imgur.com/e0fKG8F.png)
 asdfasdf
 
 ## External Opportunities
