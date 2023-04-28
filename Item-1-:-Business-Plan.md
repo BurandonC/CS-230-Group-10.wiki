@@ -25,6 +25,10 @@ Timofay Udalkin is a Computer Science student currently studying at CSU East Bay
 ![](https://i.imgur.com/e0fKG8F.png)
 asdfasdf
 
+## Yangang Zhang (Frank)
+Yangang Zhang is an International student who studies Computer Science at CSU East Bay. He has dedicated his career to using technology to improve access to mental health services and create innovative solutions for mental health care. His strengths lie in his technical expertise, creative problem-solving abilities, and deep understanding of the mental health landscape.
+
+
 ## External Opportunities
 We want to showcase our service to special conferences and meetings that have notable impact towards issues we're hoping to resolve. We plan to attend Mental Health America Annual Conference [https://www.mhanational.org/conference](https://www.mhanational.org/conference) and the Health 2.0 Conference [https://www.health2con.com/events/conferences/](https://www.health2con.com/events/conferences/). These meetings are part of the mental health and digital health space.
 
