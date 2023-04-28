@@ -15,6 +15,7 @@ We are a startup company that is focused on improving the mental health of peopl
 ## The Team
 ## Brandon Chau
 Brandon is a student studying Computer Science in CSU East Bay. He has a strong background in programming languages such as Java, Python, and C++, as well as experience with database management, software development, and computer networking. Throughout his years he has been creating mobile applications and learning to build software. In addition, he has developed good problem solving skills and critical thinking while working with us. He has helped the company solve issues that fits the customer's needs.
+![](https://i.imgur.com/NueWmXn.png)
 
 ## Brandon Sandoval
 Brandon Sandoval is studying Computer Science at CSU East Bay. He has programmed in Java, C, C++, and Python, he has worked on group projects involving programming outside of school like programming and setting up a self driving RC car. He has a strong interest in programming and understands that communication with your peers is vital for everything. Not only that but he takes people's mental health very seriously. He has met people that struggle with their mental health, as a result joined with this company to help people. He takes his position at this company very seriously and strives for this company to succeed.
