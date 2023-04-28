@@ -3,7 +3,7 @@
 ***
 
 ## **Core Values**
-* The core values of our company are being result-oriented, customer focused, adaptable, and having integrity. 
+* The core values of our company is being result-oriented, customer focused, adaptable, and having integrity. 
 
 * We want to be thought off as a company that would focus on our customer's well being and recommend them proper and certified resources. Not only that but we want to be recognized as a company that is receptive to the input or criticism of our customers so we could grow as a company and aim to give better satisfaction to our users. 
 
