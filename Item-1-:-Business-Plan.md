@@ -21,6 +21,9 @@ Brandon is a student studying Computer Science in CSU East Bay. He has a strong 
 ## Brandon Sandoval
 Brandon Sandoval is studying Computer Science at CSU East Bay. He has programmed in Java, C, C++, and Python, he has worked on group projects involving programming outside of school like programming and setting up a self driving RC car. He has a strong interest in programming and understands that communication with your peers is vital for everything. Not only that but he takes people's mental health very seriously. He has met people that struggle with their mental health, as a result joined with this company to help people. He takes his position at this company very seriously and strives for this company to succeed.
 
+![20181206_121716](https://user-images.githubusercontent.com/122251295/235268406-00c4c7f7-5c72-4039-9913-e9ff4152cd0e.jpg)
+
+
 ## Timofay Udalkin
 Timofay Udalkin is a Computer Science student currently studying at CSU East Bay with a strong background in programming languages, including Swift for iOS development, Java, JavaScript, C++, C#, and Python. He has developed numerous iOS applications, games, and websites. In addition, Timofay has gained valuable experience in project management, problem-solving, and critical thinking while developing software, and has a proven track record of delivering solutions that meet the needs of customers and end-users alike.
 
