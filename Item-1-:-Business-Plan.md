@@ -23,7 +23,7 @@ Brandon Sandoval is studying Computer Science at CSU East Bay. He has programmed
 
 ## Timofay Udalkin
 Timofay Udalkin is a Computer Science student currently studying at CSU East Bay with a strong background in programming languages, including Swift for iOS development, Java, JavaScript, C++, C#, and Python. He has developed numerous iOS applications, games, and websites. In addition, Timofay has gained valuable experience in project management, problem-solving, and critical thinking while developing software, and has a proven track record of delivering solutions that meet the needs of customers and end-users alike.
-![IMG_5274](https://user-images.githubusercontent.com/125611735/235267908-4f1c63be-1115-4b1d-8c4c-d7c334664109.jpg)
+<img width="376" alt="Screenshot 2023-04-28 at 4 13 17 PM" src="https://user-images.githubusercontent.com/125611735/235268312-65e6f0cd-7ece-441f-b340-8f7621ac9940.png">
 
 
 ## Yangang Zhang (Frank)
