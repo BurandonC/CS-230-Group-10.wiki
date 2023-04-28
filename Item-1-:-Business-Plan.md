@@ -2,9 +2,9 @@
 We are a startup company that is focused on improving the mental health of people.
 
 ## Our Long-Term Vision
-* Our goal is to improve the the mental health of our users.
+* Our goal is to improve the the mental health of our users. There's an ongoing rise in mental health issues the last few years and we're developing a way for people to get help for whatever they're dealing with. We're hoping that our product is a big contributor for the overall happiness of people.
 
-* Our idea came from the news of rising mental health issues and we want to help anyone in need.
+* Our idea came from the news of rising mental health issues and we want to help anyone in need. According to a report by the World Health Organization, depression and anxiety are the most common mental disorders worldwide. It is estimated that around 264 million people globally are affected by depression, and around 284 million people have anxiety disorders.
 
 * We want our users to keep track of their mental health and use our recommended resources that can help them with their anxiety, stress, depression, or anything that might be affecting them.
 
