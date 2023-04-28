@@ -21,18 +21,15 @@ Brandon is a student studying Computer Science in CSU East Bay. He has a strong 
 ## Brandon Sandoval
 Brandon Sandoval is studying Computer Science at CSU East Bay. He has programmed in Java, C, C++, and Python, he has worked on group projects involving programming outside of school like programming and setting up a self driving RC car. He has a strong interest in programming and understands that communication with your peers is vital for everything. Not only that but he takes people's mental health very seriously. He has met people that struggle with their mental health, as a result joined with this company to help people. He takes his position at this company very seriously and strives for this company to succeed.
 
-![20181206_121716](https://user-images.githubusercontent.com/122251295/235268406-00c4c7f7-5c72-4039-9913-e9ff4152cd0e.jpg)
-<img src="https://user-images.githubusercontent.com/122251295/235268406-00c4c7f7-5c72-4039-9913-e9ff4152cd0e.jpg" width="400" height="400">
-
-
 ## Timofay Udalkin
 Timofay Udalkin is a Computer Science student currently studying at CSU East Bay with a strong background in programming languages, including Swift for iOS development, Java, JavaScript, C++, C#, and Python. He has developed numerous iOS applications, games, and websites. In addition, Timofay has gained valuable experience in project management, problem-solving, and critical thinking while developing software, and has a proven track record of delivering solutions that meet the needs of customers and end-users alike.
-
 <img width="376" alt="Screenshot 2023-04-28 at 4 13 17 PM" src="https://user-images.githubusercontent.com/125611735/235268312-65e6f0cd-7ece-441f-b340-8f7621ac9940.png">
 
 
 ## Yangang Zhang (Frank)
 Yangang Zhang is an International student who studies Computer Science at CSU East Bay. He is good at Java, JavaScript, Python, and CSS. He has dedicated his career to using technology to improve access to mental health services and create innovative solutions for mental health care. His strengths lie in his technical expertise, creative problem-solving abilities, and deep understanding of the mental health landscape.
+<img width="492" alt="IMG4 16 21" src="https://user-images.githubusercontent.com/127362385/235268596-58457fef-e719-488b-b839-dfa312eab23b.png">
+
 
 
 ## External Opportunities
